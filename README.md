@@ -38,6 +38,7 @@ This portfolio is designed to demonstrate skills in:
 
 | Project Link | Completion Date | Tools | Project Description | 
 |---|---|---|---|
+| Baltimore City Community Health Needs Assessment (CHNA) (https://github.com/ambicapvs/CommunityHealthNeedsAssesment-CHNA-/blob/main/README.md#baltimore-city-community-health-needs-assessment-chna-20232024-power-bi-analysis) | 2026 |Microsoft Excel, Power BI and Power Query |An ETL and data-visualization project that turns the primary-data findings of the 2023–2024 Baltimore City Community Health Needs Assessment |
 | Customer Behavior Analysis (https://github.com/ambicapvs/Customer_Shopping_Behavior_Analysis)| May 2025 | Python,SQL,PowerBI,Jupyter Notebook  | An end-to-end data analytics projectthat explores customer purchase behavior using Python for exploratory dataanalysis, MySQL for querying, and Power BI for interactive dashboards. |
 | Revenue Analytics Dashboards https://github.com/ambicapvs/Sales-and-Profitability-Dashboard | Mar 2023 |Python, PostgreSQL, Jupyter Notebook | Designed, created, and deployed a custom data model  Jupyter Notebook. |
 
